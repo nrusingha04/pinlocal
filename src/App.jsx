@@ -211,6 +211,7 @@ export default function App() {
           <AreaOverview
             areaInfo={areaInfo}
             totalCompanies={companies.length}
+            companies={companies}
             viewMode={viewMode}
             setViewMode={setViewMode}
           />
