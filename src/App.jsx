@@ -13,7 +13,7 @@ import { Building2, SearchX, Sparkles, Heart, AlertCircle } from 'lucide-react';
 
 export default function App() {
   const [pincode, setPincode] = useState('560001');
-  const [apiKey, setApiKey] = useState(() => localStorage.getItem('pinlocal_google_api_key') || 'AIzaSyArF28pLEaLbLzCHKQGnzyOomdMlOaNrXU');
+  const [apiKey, setApiKey] = useState(() => localStorage.getItem('pinlocal_google_api_key') || import.meta.env.VITE_GOOGLE_MAPS_API_KEY || '');
   const [areaInfo, setAreaInfo] = useState(null);
   const [companies, setCompanies] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
