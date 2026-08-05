@@ -1,3 +1,4 @@
+/** PinLocal AI - TailwindCSS Configuration */
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [

@@ -43,18 +43,24 @@ git clone https://github.com/nrusingha04/pinLocal.git
 cd pinLocal
 ```
 
-### 3. Install Dependencies
+### 3. Environment Setup (Optional)
+Copy `.env.example` to `.env` if you wish to use a custom Google Maps Places API key:
+```bash
+cp .env.example .env
+```
+
+### 4. Install Dependencies
 ```bash
 npm install
 ```
 
-### 4. Run Development Server
+### 5. Run Development Server
 ```bash
 npm run dev
 ```
 Open your browser and navigate to `http://localhost:5173`.
 
-### 5. Build for Production
+### 6. Build for Production
 ```bash
 npm run build
 ```
@@ -64,7 +70,7 @@ npm run build
 ## 📁 Project Structure
 
 ```
-pinLocal/
+pinlocal/
 ├── src/
 │   ├── components/
 │   │   ├── ApiKeyModal.jsx     # Google Maps API Key Config Modal
@@ -81,6 +87,8 @@ pinLocal/
 │   ├── App.jsx                 # Main Application Layout & State Management
 │   ├── main.jsx                # Application Entry Point
 │   └── index.css               # Design System, Glassmorphism & Cyber Glow Tokens
+├── .env.example                # Environment Variable Template
+├── .gitignore                  # Git Ignore Rules (.env protected)
 ├── index.html
 ├── package.json
 ├── tailwind.config.js

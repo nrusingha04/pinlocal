@@ -1,7 +1,7 @@
-{
   "name": "pinlocal",
   "private": true,
   "version": "1.0.0",
+  "description": "Instant Pincode-based local business intelligence, B2B lead discovery radar & AI outreach generator",
   "type": "module",
   "scripts": {
     "dev": "vite",
